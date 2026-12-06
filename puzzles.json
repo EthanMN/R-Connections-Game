@@ -1,79 +1,209 @@
 [
   {
     "id": 1,
-    "title": "UCLA & Campus Life",
+    "title": "Card Games & Hidden Keys",
     "groups": [
       {
-        "category": "UCLA DINING HALLS",
+        "category": "CARD GAMES",
         "difficulty": "Yellow (Straightforward)",
-        "words": ["DE NEVE", "BRUIN PLATE", "EPICURIA", "FEAST"]
+        "words": ["BRIDGE", "HEARTS", "SPADES", "WAR"]
       },
       {
-        "category": "THINGS FOUND ON BRUIN WALK",
+        "category": "PARTS OF A SHOE",
         "difficulty": "Green (Medium)",
-        "words": ["FLYERS", "SCOOTERS", "CLUB TABLES", "BEAR STATUE"]
+        "words": ["TONGUE", "SOLE", "HEEL", "LACE"]
       },
       {
-        "category": "WORDS BEFORE 'HALL' ON CAMPUS",
+        "category": "___FISH",
         "difficulty": "Blue (Tricky)",
-        "words": ["ROYCE", "POWELL", "BOELTER", "HAINES"]
+        "words": ["SWORD", "CAT", "STAR", "JELLY"]
       },
       {
-        "category": "R FUNCTIONS HIDING IN CAMPUS WORDS",
+        "category": "HAVE KEYS",
         "difficulty": "Purple (Wordplay)",
-        "words": ["APPLY", "MERGE", "SAMPLE", "TABLE"]
+        "words": ["PIANO", "KEYBOARD", "MAP", "FLORIDA"]
       }
     ]
   },
   {
     "id": 2,
-    "title": "Stats 20 & Data Science",
+    "title": "Snakes, Code & Hidden Anatomy",
     "groups": [
       {
-        "category": "ATOMIC VECTOR TYPES IN R",
+        "category": "WAYS TO COOK",
         "difficulty": "Yellow (Straightforward)",
-        "words": ["LOGICAL", "INTEGER", "DOUBLE", "CHARACTER"]
+        "words": ["BAKE", "ROAST", "GRILL", "FRY"]
       },
       {
-        "category": "FLOW CONTROL KEYWORDS",
+        "category": "SNAKES",
         "difficulty": "Green (Medium)",
-        "words": ["WHILE", "REPEAT", "BREAK", "NEXT"]
+        "words": ["COBRA", "VIPER", "MAMBA", "BOA"]
       },
       {
-        "category": "BASE R SUMMARY FUNCTIONS",
+        "category": "PROGRAMMING LANGUAGES",
         "difficulty": "Blue (Tricky)",
-        "words": ["MEAN", "MEDIAN", "RANGE", "QUANTILE"]
+        "words": ["PYTHON", "JAVA", "RUBY", "SWIFT"]
       },
       {
-        "category": "THINGS THAT CAN BE 'TIDY' OR 'DIRTY'",
+        "category": "HIDDEN BODY PARTS",
         "difficulty": "Purple (Wordplay)",
-        "words": ["DATA", "ROOM", "LAUNDRY", "MARTINI"]
+        "words": ["CHARM", "EARTH", "LEGEND", "SHIP"]
       }
     ]
   },
   {
     "id": 3,
-    "title": "Wordplay & Pop Culture",
+    "title": "Baseball, Eyewear & Lights",
     "groups": [
       {
-        "category": "CARD GAMES",
+        "category": "BASEBALL TERMS",
         "difficulty": "Yellow (Straightforward)",
-        "words": ["POKER", "BRIDGE", "HEARTS", "SPADES"]
+        "words": ["BAT", "PITCH", "BASE", "GLOVE"]
       },
       {
-        "category": "THINGS WITH KEYS",
+        "category": "PARTS OF EYEGLASSES",
         "difficulty": "Green (Medium)",
-        "words": ["PIANO", "KEYBOARD", "FLORIDA", "MAP"]
+        "words": ["BRIDGE", "FRAME", "LENS", "TEMPLE"]
+      },
+      {
+        "category": "___BALL",
+        "difficulty": "Blue (Tricky)",
+        "words": ["BASKET", "FOOT", "MEAT", "SNOW"]
+      },
+      {
+        "category": "___LIGHT",
+        "difficulty": "Purple (Wordplay)",
+        "words": ["FLASH", "MOON", "SPOT", "TAIL"]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Lengths, Birds & Locks",
+    "groups": [
+      {
+        "category": "UNITS OF LENGTH",
+        "difficulty": "Yellow (Straightforward)",
+        "words": ["INCH", "FOOT", "YARD", "MILE"]
+      },
+      {
+        "category": "BIRDS",
+        "difficulty": "Green (Medium)",
+        "words": ["CRANE", "FINCH", "ROBIN", "SWALLOW"]
+      },
+      {
+        "category": "FASTENERS",
+        "difficulty": "Blue (Tricky)",
+        "words": ["BOLT", "NAIL", "NUT", "SCREW"]
+      },
+      {
+        "category": "___ LOCK",
+        "difficulty": "Purple (Wordplay)",
+        "words": ["AIR", "CAPS", "DEAD", "PAD"]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Greens, Planets & Chips",
+    "groups": [
+      {
+        "category": "SHADES OF GREEN",
+        "difficulty": "Yellow (Straightforward)",
+        "words": ["OLIVE", "LIME", "EMERALD", "MINT"]
+      },
+      {
+        "category": "PLANET NAMES",
+        "difficulty": "Green (Medium)",
+        "words": ["MERCURY", "MARS", "SATURN", "EARTH"]
+      },
+      {
+        "category": "TYPES OF COATS",
+        "difficulty": "Blue (Tricky)",
+        "words": ["TRENCH", "PEA", "PARKA", "DUFFEL"]
       },
       {
         "category": "___ CHIP",
-        "difficulty": "Blue (Tricky)",
-        "words": ["POTATO", "CHOCOLATE", "MICRO", "POKER FACE"]
+        "difficulty": "Purple (Wordplay)",
+        "words": ["POTATO", "POKER", "MICRO", "CHOCOLATE"]
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Cards, Socks & Trees",
+    "groups": [
+      {
+        "category": "CARD SUITS",
+        "difficulty": "Yellow (Straightforward)",
+        "words": ["HEARTS", "DIAMONDS", "CLUBS", "SPADES"]
       },
       {
-        "category": "PALINDROMES",
+        "category": "TAROT CARDS",
+        "difficulty": "Green (Medium)",
+        "words": ["FOOL", "SUN", "EMPEROR", "STRENGTH"]
+      },
+      {
+        "category": "TYPES OF SOCKS",
+        "difficulty": "Blue (Tricky)",
+        "words": ["CREW", "ANKLE", "TUBE", "COMPRESSION"]
+      },
+      {
+        "category": "TYPES OF TREES",
         "difficulty": "Purple (Wordplay)",
-        "words": ["RADAR", "LEVEL", "KAYAK", "CIVIC"]
+        "words": ["PINE", "OAK", "ASPEN", "REDWOOD"]
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Cars, Workouts & Weather Homophones",
+    "groups": [
+      {
+        "category": "SPEAK QUIETLY",
+        "difficulty": "Yellow (Straightforward)",
+        "words": ["WHISPER", "MUMBLE", "MUTTER", "MURMUR"]
+      },
+      {
+        "category": "WEIGHT TRAINING EXERCISES",
+        "difficulty": "Green (Medium)",
+        "words": ["CURL", "PRESS", "SQUAT", "LUNGE"]
+      },
+      {
+        "category": "CAR MODELS",
+        "difficulty": "Blue (Tricky)",
+        "words": ["MUSTANG", "CHARGER", "CHALLENGER", "CORVETTE"]
+      },
+      {
+        "category": "HOMOPHONES OF WEATHER TERMS",
+        "difficulty": "Purple (Wordplay)",
+        "words": ["REIGN", "HALE", "DUE", "MISSED"]
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Coins, Dental Terms & Sticks",
+    "groups": [
+      {
+        "category": "COME TO A STOP",
+        "difficulty": "Yellow (Straightforward)",
+        "words": ["FREEZE", "PAUSE", "HALT", "STOP"]
+      },
+      {
+        "category": "U.S. COINS",
+        "difficulty": "Green (Medium)",
+        "words": ["PENNY", "NICKEL", "DIME", "QUARTER"]
+      },
+      {
+        "category": "DENTAL TERMS",
+        "difficulty": "Blue (Tricky)",
+        "words": ["CROWN", "ENAMEL", "ROOT", "MOLAR"]
+      },
+      {
+        "category": "___STICK",
+        "difficulty": "Purple (Wordplay)",
+        "words": ["CANDLE", "LIP", "JOY", "DRUM"]
       }
     ]
   }

@@ -1,7 +1,7 @@
 # ==============================================================================
 # STATS 20 FINAL PROJECT: R CONNECTIONS (TEXT-BASED EDITION)
 # How to play:
-#   1. Source this file (or run source("connections_game.R"))
+#   1. Source this file (or run source("group_9.R"))
 #   2. Run: play_connections()
 # ==============================================================================
 
@@ -88,23 +88,27 @@ render_board <- function(remaining_words, solved_groups, mistakes_left, past_gue
 parse_player_input <- function(raw_input, remaining_words) {
   cleaned <- trimws(toupper(raw_input))
   
-  # Check single-letter commands
-  if (cleaned %in% c("S", "SHUFFLE")) {
-    return(list(type = "SHUFFLE"))
-  }
-  if (cleaned %in% c("H", "HINT")) {
-    return(list(type = "HINT"))
-  }
-  if (cleaned %in% c("Q", "QUIT", "EXIT")) {
-    return(list(type = "QUIT"))
-  }
+  if (cleaned %in% c("S", "SHUFFLE")) return(list(type = "SHUFFLE"))
+  if (cleaned %in% c("H", "HINT")) return(list(type = "HINT"))
+  if (cleaned %in% c("Q", "QUIT", "EXIT")) return(list(type = "QUIT"))
   
-  # Split input by commas or whitespace
-  tokens <- unlist(strsplit(cleaned, "[,\\s]+"))
+  # Split by commas first, or whitespace if no commas
+  if (grepl(",", cleaned)) {
+    tokens <- trimws(unlist(strsplit(cleaned, ",")))
+  } else {
+    tokens <- trimws(unlist(strsplit(cleaned, "\\s+")))
+  }
   tokens <- tokens[tokens != ""]
   
-  # Case A: Player entered 4 numbers corresponding to grid indices
-  if (length(tokens) == 4 && all(grepl("^[0-9]+$", tokens))) {
+  if (length(tokens) != 4) {
+    return(list(
+      type = "ERROR",
+      msg = "Please enter exactly 4 numbers (e.g. '1 2 3 4') or 4 comma-separated words."
+    ))
+  }
+  
+  # Check if tokens are numbers
+  if (all(grepl("^[0-9]+$", tokens))) {
     idx <- as.integer(tokens)
     if (any(is.na(idx)) || any(idx < 1) || any(idx > length(remaining_words))) {
       return(list(type = "ERROR", msg = "Number out of range. Pick numbers shown on the board."))
@@ -115,32 +119,20 @@ parse_player_input <- function(raw_input, remaining_words) {
     return(list(type = "GUESS", words = remaining_words[idx]))
   }
   
-  # Case B: Player typed actual words (supports multi-word entries via comma separation)
-  comma_tokens <- trimws(unlist(strsplit(cleaned, ",")))
-  comma_tokens <- comma_tokens[comma_tokens != ""]
-  
-  candidate_words <- if (length(comma_tokens) == 4) comma_tokens else tokens
-  
-  if (length(candidate_words) != 4) {
-    return(list(
-      type = "ERROR",
-      msg = "Please enter exactly 4 numbers (e.g. '1 2 3 4') or 4 comma-separated words."
-    ))
-  }
-  
-  if (length(unique(candidate_words)) != 4) {
+  # Otherwise, treat as words
+  if (length(unique(tokens)) != 4) {
     return(list(type = "ERROR", msg = "You entered duplicate words. Select 4 unique words."))
   }
   
-  if (!all(candidate_words %in% remaining_words)) {
-    bad <- candidate_words[!(candidate_words %in% remaining_words)]
+  if (!all(tokens %in% remaining_words)) {
+    bad <- tokens[!(tokens %in% remaining_words)]
     return(list(
       type = "ERROR",
       msg = paste("Invalid or already-solved word(s):", paste(bad, collapse = ", "))
     ))
   }
   
-  return(list(type = "GUESS", words = candidate_words))
+  return(list(type = "GUESS", words = tokens))
 }
 
 # ------------------------------------------------------------------------------
