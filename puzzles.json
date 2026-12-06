@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "title": "UCLA & Campus Life",
+    "groups": [
+      {
+        "category": "UCLA DINING HALLS",
+        "difficulty": "Yellow (Straightforward)",
+        "words": ["DE NEVE", "BRUIN PLATE", "EPICURIA", "FEAST"]
+      },
+      {
+        "category": "THINGS FOUND ON BRUIN WALK",
+        "difficulty": "Green (Medium)",
+        "words": ["FLYERS", "SCOOTERS", "CLUB TABLES", "BEAR STATUE"]
+      },
+      {
+        "category": "WORDS BEFORE 'HALL' ON CAMPUS",
+        "difficulty": "Blue (Tricky)",
+        "words": ["ROYCE", "POWELL", "BOELTER", "HAINES"]
+      },
+      {
+        "category": "R FUNCTIONS HIDING IN CAMPUS WORDS",
+        "difficulty": "Purple (Wordplay)",
+        "words": ["APPLY", "MERGE", "SAMPLE", "TABLE"]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Stats 20 & Data Science",
+    "groups": [
+      {
+        "category": "ATOMIC VECTOR TYPES IN R",
+        "difficulty": "Yellow (Straightforward)",
+        "words": ["LOGICAL", "INTEGER", "DOUBLE", "CHARACTER"]
+      },
+      {
+        "category": "FLOW CONTROL KEYWORDS",
+        "difficulty": "Green (Medium)",
+        "words": ["WHILE", "REPEAT", "BREAK", "NEXT"]
+      },
+      {
+        "category": "BASE R SUMMARY FUNCTIONS",
+        "difficulty": "Blue (Tricky)",
+        "words": ["MEAN", "MEDIAN", "RANGE", "QUANTILE"]
+      },
+      {
+        "category": "THINGS THAT CAN BE 'TIDY' OR 'DIRTY'",
+        "difficulty": "Purple (Wordplay)",
+        "words": ["DATA", "ROOM", "LAUNDRY", "MARTINI"]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Wordplay & Pop Culture",
+    "groups": [
+      {
+        "category": "CARD GAMES",
+        "difficulty": "Yellow (Straightforward)",
+        "words": ["POKER", "BRIDGE", "HEARTS", "SPADES"]
+      },
+      {
+        "category": "THINGS WITH KEYS",
+        "difficulty": "Green (Medium)",
+        "words": ["PIANO", "KEYBOARD", "FLORIDA", "MAP"]
+      },
+      {
+        "category": "___ CHIP",
+        "difficulty": "Blue (Tricky)",
+        "words": ["POTATO", "CHOCOLATE", "MICRO", "POKER FACE"]
+      },
+      {
+        "category": "PALINDROMES",
+        "difficulty": "Purple (Wordplay)",
+        "words": ["RADAR", "LEVEL", "KAYAK", "CIVIC"]
+      }
+    ]
+  }
+]

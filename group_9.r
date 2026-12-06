@@ -6,89 +6,18 @@
 # ==============================================================================
 
 # ------------------------------------------------------------------------------
-# 1. PUZZLE BANK (Modular Data Layer)
+# 1. PUZZLE BANK (Modular Data Layer - JSON Powered)
 # ------------------------------------------------------------------------------
-get_puzzle_bank <- function() {
-  list(
-    list(
-      id = 1,
-      title = "UCLA & Campus Life",
-      groups = list(
-        list(
-          category = "UCLA DINING HALLS",
-          difficulty = "Yellow (Straightforward)",
-          words = c("DE NEVE", "BRUIN PLATE", "EPICURIA", "FEAST")
-        ),
-        list(
-          category = "THINGS FOUND ON BRUIN WALK",
-          difficulty = "Green (Medium)",
-          words = c("FLYERS", "SCOOTERS", "CLUB TABLES", "BEAR STATUE")
-        ),
-        list(
-          category = "WORDS BEFORE 'HALL' ON CAMPUS",
-          difficulty = "Blue (Tricky)",
-          words = c("ROYCE", "POWELL", "BOELTER", "HAINES")
-        ),
-        list(
-          category = "R FUNCTIONS HIDING IN CAMPUS WORDS",
-          difficulty = "Purple (Wordplay)",
-          words = c("APPLY", "MERGE", "SAMPLE", "TABLE")
-        )
-      )
-    ),
-    list(
-      id = 2,
-      title = "Stats 20 & Data Science",
-      groups = list(
-        list(
-          category = "ATOMIC VECTOR TYPES IN R",
-          difficulty = "Yellow (Straightforward)",
-          words = c("LOGICAL", "INTEGER", "DOUBLE", "CHARACTER")
-        ),
-        list(
-          category = "FLOW CONTROL KEYWORDS",
-          difficulty = "Green (Medium)",
-          words = c("WHILE", "REPEAT", "BREAK", "NEXT")
-        ),
-        list(
-          category = "BASE R SUMMARY FUNCTIONS",
-          difficulty = "Blue (Tricky)",
-          words = c("MEAN", "MEDIAN", "RANGE", "QUANTILE")
-        ),
-        list(
-          category = "THINGS THAT CAN BE 'TIDY' OR 'DIRTY'",
-          difficulty = "Purple (Wordplay)",
-          words = c("DATA", "ROOM", "LAUNDRY", "MARTINI")
-        )
-      )
-    ),
-    list(
-      id = 3,
-      title = "Wordplay & Pop Culture",
-      groups = list(
-        list(
-          category = "CARD GAMES",
-          difficulty = "Yellow (Straightforward)",
-          words = c("POKER", "BRIDGE", "HEARTS", "SPADES")
-        ),
-        list(
-          category = "THINGS WITH KEYS",
-          difficulty = "Green (Medium)",
-          words = c("PIANO", "KEYBOARD", "FLORIDA", "MAP")
-        ),
-        list(
-          category = "___ CHIP",
-          difficulty = "Blue (Tricky)",
-          words = c("POTATO", "CHOCOLATE", "MICRO", "POKER FACE")
-        ),
-        list(
-          category = "PALINDROMES",
-          difficulty = "Purple (Wordplay)",
-          words = c("RADAR", "LEVEL", "KAYAK", "CIVIC")
-        )
-      )
-    )
-  )
+library(jsonlite)
+
+get_puzzle_bank <- function(filepath = "puzzles.json") {
+  if (!file.exists(filepath)) {
+    stop(sprintf("Error: Could not find '%s'.", filepath))
+  }
+  
+  # Read JSON and keep structure as nested R lists
+  puzzles <- jsonlite::fromJSON(filepath, simplifyVector = FALSE)
+  return(puzzles)
 }
 
 # ------------------------------------------------------------------------------
