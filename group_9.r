@@ -19,11 +19,11 @@ get_puzzle_bank <- function(filepath = "puzzles.json") {
 # 2. DISPLAY & FORMATTING
 print_banner <- function() {
   cat("\n============================================================\n")
-  cat("                 R CONNECTIONS: WORD PUZZLE                 \n")
+  cat("                  BRUIN CONNECTIONS: WORD PUZZLE                 \n")
   cat("============================================================\n")
   cat("Goal: Group 16 words into 4 hidden categories of 4 words.\n")
   cat("Commands during play:\n")
-  cat("  * Enter 4 numbers (e.g., 1 5 9 12) OR 4 exact words\n")
+  cat("  * Enter 4 numbers (e.g., 1 5 9 12) OR 4 exact words separated by commas\n")
   cat("  * Type 'S' to shuffle the board\n")
   cat("  * Type 'H' for a hint (costs 1 life)\n")
   cat("  * Type 'Q' to quit\n")
@@ -238,7 +238,7 @@ run_puzzle_session <- function(puzzle) {
     }
   }
   
-  # End-of-game summary
+  # End of game summary
   cat("\n============================================================\n")
   if (length(unsolved_groups) == 0) {
     cat("                  CONGRATULATIONS! YOU WON!                 \n")
