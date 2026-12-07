@@ -2,6 +2,9 @@
 # How to play:
 #   1. Source this file by source("group_9.r")
 #   2. Run: play_connections()
+#   3. Group Members: Group Members: Ethan Njikang UID 006695268, Omar Rakha UID 106984791, Ethan Smith UID 606986330, 
+#                                    Ilyas Syed 406501174, Bilal Salman 306599048, Zakaria Jaber 806120766
+
 
 # 1. PUZZLE BANK
 library(jsonlite)
