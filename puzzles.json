@@ -206,5 +206,109 @@
         "words": ["CANDLE", "LIP", "JOY", "DRUM"]
       }
     ]
+  },
+  {
+    "id": 9,
+    "title": "Instruments, Months & Fasteners",
+    "groups": [
+      {
+        "category": "MUSICAL INSTRUMENTS",
+        "difficulty": "Yellow (Straightforward)",
+        "words": ["PIANO", "VIOLIN", "GUITAR", "FLUTE"]
+      },
+      {
+        "category": "CONSECUTIVE MONTHS STARTING IN MARCH",
+        "difficulty": "Green (Medium)",
+        "words": ["MARCH", "APRIL", "MAY", "JUNE"]
+      },
+      {
+        "category": "PARTS OF A TREE",
+        "difficulty": "Blue (Tricky)",
+        "words": ["BARK", "LEAF", "ROOT", "TRUNK"]
+      },
+      {
+        "category": "TYPES OF FASTENERS",
+        "difficulty": "Purple (Wordplay)",
+        "words": ["BOLT", "ZIP", "BUCKLE", "BUTTON"]
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Winter Wear, Gems & Ball Sports",
+    "groups": [
+      {
+        "category": "WINTER CLOTHING",
+        "difficulty": "Yellow (Straightforward)",
+        "words": ["SCARF", "GLOVES", "HAT", "COAT"]
+      },
+      {
+        "category": "GEMSTONES",
+        "difficulty": "Green (Medium)",
+        "words": ["RUBY", "EMERALD", "SAPPHIRE", "DIAMOND"]
+      },
+      {
+        "category": "ACTIONS PERFORMED IN BALL SPORTS",
+        "difficulty": "Blue (Tricky)",
+        "words": ["KICK", "THROW", "CATCH", "DRIBBLE"]
+      },
+      {
+        "category": "TYPES OF FISH",
+        "difficulty": "Purple (Wordplay)",
+        "words": ["BASS", "SALMON", "TROUT", "TUNA"]
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Stats, Minecraft & UCLA Hoops",
+    "groups": [
+      {
+        "category": "DESCRIPTIVE STATISTICS",
+        "difficulty": "Yellow (Straightforward)",
+        "words": ["MEAN", "MEDIAN", "MODE", "RANGE"]
+      },
+      {
+        "category": "MINECRAFT ENCHANTMENTS",
+        "difficulty": "Green (Medium)",
+        "words": ["POWER", "FORTUNE", "MENDING", "LOYALTY"]
+      },
+      {
+        "category": "SURNAMES OF UCLA BASKETBALL ALUMNI WHO PLAYED IN THE NBA",
+        "difficulty": "Blue (Tricky)",
+        "words": ["LOVE", "HOLIDAY", "BALL", "WESTBROOK"]
+      },
+      {
+        "category": "GOLD ___",
+        "difficulty": "Purple (Wordplay)",
+        "words": ["RUSH", "MINE", "MEDAL", "STANDARD"]
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Soccer, Waterways & Pokémon",
+    "groups": [
+      {
+        "category": "SOCCER TECHNIQUES",
+        "difficulty": "Yellow (Straightforward)",
+        "words": ["CHIP", "NUTMEG", "VOLLEY", "HEADER"]
+      },
+      {
+        "category": "COASTAL BODIES OF WATER",
+        "difficulty": "Green (Medium)",
+        "words": ["BAY", "GULF", "SOUND", "STRAIT"]
+      },
+      {
+        "category": "POKÉMON TYPES",
+        "difficulty": "Blue (Tricky)",
+        "words": ["GHOST", "DRAGON", "GROUND", "ROCK"]
+      },
+      {
+        "category": "FREE ___",
+        "difficulty": "Purple (Wordplay)",
+        "words": ["KICK", "THROW", "AGENT", "FALL"]
+      }
+    ]
   }
 ]

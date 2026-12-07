@@ -1,13 +1,9 @@
-# ==============================================================================
-# STATS 20 FINAL PROJECT: R CONNECTIONS (TEXT-BASED EDITION)
+# STATS 20 FINAL PROJECT: Bruin Connections
 # How to play:
-#   1. Source this file (or run source("group_9.R"))
+#   1. Source this file by source("group_9.r")
 #   2. Run: play_connections()
-# ==============================================================================
 
-# ------------------------------------------------------------------------------
-# 1. PUZZLE BANK (Modular Data Layer - JSON Powered)
-# ------------------------------------------------------------------------------
+# 1. PUZZLE BANK
 library(jsonlite)
 
 get_puzzle_bank <- function(filepath = "puzzles.json") {
@@ -15,14 +11,12 @@ get_puzzle_bank <- function(filepath = "puzzles.json") {
     stop(sprintf("Error: Could not find '%s'.", filepath))
   }
   
-  # Read JSON and keep structure as nested R lists
+  # Read JSON
   puzzles <- jsonlite::fromJSON(filepath, simplifyVector = FALSE)
   return(puzzles)
 }
 
-# ------------------------------------------------------------------------------
-# 2. DISPLAY & FORMATTING HELPERS
-# ------------------------------------------------------------------------------
+# 2. DISPLAY & FORMATTING
 print_banner <- function() {
   cat("\n============================================================\n")
   cat("                 R CONNECTIONS: WORD PUZZLE                 \n")
@@ -72,7 +66,7 @@ render_board <- function(remaining_words, solved_groups, mistakes_left, past_gue
     cat("------------------------------------------------------------\n")
   }
   
-  # Show prior incorrect guesses so players don't repeat mistakes
+  # Show prior incorrect guesses
   if (length(past_guesses) > 0) {
     cat("Previous Incorrect Guesses:\n")
     for (g in past_guesses) {
@@ -82,9 +76,7 @@ render_board <- function(remaining_words, solved_groups, mistakes_left, past_gue
   }
 }
 
-# ------------------------------------------------------------------------------
 # 3. INPUT PARSING & VALIDATION
-# ------------------------------------------------------------------------------
 parse_player_input <- function(raw_input, remaining_words) {
   cleaned <- trimws(toupper(raw_input))
   
@@ -92,7 +84,6 @@ parse_player_input <- function(raw_input, remaining_words) {
   if (cleaned %in% c("H", "HINT")) return(list(type = "HINT"))
   if (cleaned %in% c("Q", "QUIT", "EXIT")) return(list(type = "QUIT"))
   
-  # Split by commas first, or whitespace if no commas
   if (grepl(",", cleaned)) {
     tokens <- trimws(unlist(strsplit(cleaned, ",")))
   } else {
@@ -119,7 +110,7 @@ parse_player_input <- function(raw_input, remaining_words) {
     return(list(type = "GUESS", words = remaining_words[idx]))
   }
   
-  # Otherwise, treat as words
+  # Treat as words
   if (length(unique(tokens)) != 4) {
     return(list(type = "ERROR", msg = "You entered duplicate words. Select 4 unique words."))
   }
@@ -135,9 +126,7 @@ parse_player_input <- function(raw_input, remaining_words) {
   return(list(type = "GUESS", words = tokens))
 }
 
-# ------------------------------------------------------------------------------
 # 4. CORE GAME EVALUATION LOGIC
-# ------------------------------------------------------------------------------
 evaluate_guess <- function(guess_words, unsolved_groups) {
   best_overlap <- 0
   matched_group_idx <- NA
@@ -163,16 +152,14 @@ evaluate_guess <- function(guess_words, unsolved_groups) {
 }
 
 give_hint <- function(unsolved_groups) {
-  # Pick the easiest remaining group (first in list) and reveal its category name
+  # Pick the easiest remaining group and reveal its category name
   target <- unsolved_groups[[1]]
   sample_word <- sample(target$words, 1)
   cat(sprintf("\n[HINT] Look for the category '%s' — one word in it is '%s'.\n",
               target$category, sample_word))
 }
 
-# ------------------------------------------------------------------------------
 # 5. SINGLE PUZZLE SESSION LOOP
-# ------------------------------------------------------------------------------
 run_puzzle_session <- function(puzzle) {
   unsolved_groups <- puzzle$groups
   solved_groups <- list()
@@ -268,9 +255,7 @@ run_puzzle_session <- function(puzzle) {
   return(ifelse(length(unsolved_groups) == 0, "WIN", "LOSS"))
 }
 
-# ------------------------------------------------------------------------------
-# 6. MAIN ENTRY POINT (Single-Line Launcher)
-# ------------------------------------------------------------------------------
+# 6. MAIN ENTRY POINT
 play_connections <- function() {
   print_banner()
   puzzles <- get_puzzle_bank()
